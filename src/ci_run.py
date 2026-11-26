@@ -76,6 +76,8 @@ def main():
             state = json.load(f)
     else:
         state = {"items": {}, "history": []}
+    state.setdefault("items", {})
+    state.setdefault("history", [])
     uploaded_items = state.get("items", {})
 
     pending_videos = [v for v in videos if v["id"] not in uploaded_items]
