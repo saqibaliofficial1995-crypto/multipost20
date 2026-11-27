@@ -44,6 +44,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-27T00:33:01.392439+00:00"
+    },
+    "103vDAolyWAZ48IzCkmbSTKCmyGggD2Hk": {
+      "name": "Reel 53 - The Smallest Routine Is His Safest Place.mp4",
+      "yt_id": "ANkfXzd-cq8",
+      "yt_url": "https://youtu.be/ANkfXzd-cq8",
+      "title": "The secret behind this glowing baby... #Shorts",
+      "topic": "parenting animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baby",
+        "#parenting"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-27T13:47:52.177240+00:00"
     }
   },
   "history": [
@@ -69,6 +84,14 @@
       "topic": "Animated life lesson",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-27T00:33:01.392439+00:00"
+    },
+    {
+      "drive_id": "103vDAolyWAZ48IzCkmbSTKCmyGggD2Hk",
+      "yt_id": "ANkfXzd-cq8",
+      "title": "The secret behind this glowing baby... #Shorts",
+      "topic": "parenting animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-27T13:47:52.177240+00:00"
     }
   ]
 }
