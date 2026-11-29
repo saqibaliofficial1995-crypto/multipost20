@@ -119,6 +119,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-29T13:15:55.367116+00:00"
+    },
+    "12AkM4d9ta1s_1MnDGMTNmbHgGMOd5ruI": {
+      "name": "Reel 05 - The Voice Inside His Head.mp4",
+      "yt_id": "u7F7a4vvdQI",
+      "yt_url": "https://youtu.be/u7F7a4vvdQI",
+      "title": "The power of patience in parenting #Shorts",
+      "topic": "Parenting Patience",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#parenting",
+        "#patience"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-29T22:40:06.233740+00:00"
     }
   },
   "history": [
@@ -184,6 +199,14 @@
       "topic": "Family Animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-29T13:15:55.367116+00:00"
+    },
+    {
+      "drive_id": "12AkM4d9ta1s_1MnDGMTNmbHgGMOd5ruI",
+      "yt_id": "u7F7a4vvdQI",
+      "title": "The power of patience in parenting #Shorts",
+      "topic": "Parenting Patience",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-29T22:40:06.233740+00:00"
     }
   ]
 }
