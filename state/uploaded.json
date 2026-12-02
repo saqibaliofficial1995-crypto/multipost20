@@ -164,6 +164,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-01T06:47:46.724819+00:00"
+    },
+    "12NA4ZfG_wAosFYgCvS8dpVUhPjab7gRv": {
+      "name": "Reel 08 - He Hits Because He Has No Words Yet.mp4",
+      "yt_id": "8_Do_0dlrKM",
+      "yt_url": "https://youtu.be/8_Do_0dlrKM",
+      "title": "The secret to calming a stormy mood #Shorts",
+      "topic": "emotional support",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#emotional",
+        "#friendship"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-02T07:55:43.020184+00:00"
     }
   },
   "history": [
@@ -253,6 +268,14 @@
       "topic": "Family animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-01T06:47:46.724819+00:00"
+    },
+    {
+      "drive_id": "12NA4ZfG_wAosFYgCvS8dpVUhPjab7gRv",
+      "yt_id": "8_Do_0dlrKM",
+      "title": "The secret to calming a stormy mood #Shorts",
+      "topic": "emotional support",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-02T07:55:43.020184+00:00"
     }
   ]
 }
