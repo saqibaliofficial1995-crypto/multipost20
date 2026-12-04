@@ -209,6 +209,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-04T08:56:40.036996+00:00"
+    },
+    "1nQEb-BEuEhIAxV2uvpeTJ9wkWGZ0smck": {
+      "name": "Reel 11 - She Copies Your Calm, Not Your Lecture.mp4",
+      "yt_id": "jYJVUMhpKco",
+      "yt_url": "https://youtu.be/jYJVUMhpKco",
+      "title": "The secret to true love revealed... #Shorts",
+      "topic": "Motherhood and Love",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#motherhood",
+        "#love"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-04T19:00:03.902512+00:00"
     }
   },
   "history": [
@@ -322,6 +337,14 @@
       "topic": "Parenting animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-04T08:56:40.036996+00:00"
+    },
+    {
+      "drive_id": "1nQEb-BEuEhIAxV2uvpeTJ9wkWGZ0smck",
+      "yt_id": "jYJVUMhpKco",
+      "title": "The secret to true love revealed... #Shorts",
+      "topic": "Motherhood and Love",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-04T19:00:03.902512+00:00"
     }
   ]
 }
