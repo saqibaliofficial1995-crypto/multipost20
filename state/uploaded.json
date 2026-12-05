@@ -224,6 +224,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-04T19:00:03.902512+00:00"
+    },
+    "1RF_50T86B7Z1MVDXBT-p7m9Smj2Cpi7Y": {
+      "name": "Reel 12 - The Bedtime Battle Is About Connection.mp4",
+      "yt_id": "C9g6NhSiOu8",
+      "yt_url": "https://youtu.be/C9g6NhSiOu8",
+      "title": "The most comforting bedtime routine... #Shorts",
+      "topic": "Bedtime Story",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#relaxing",
+        "#bedtime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T13:15:49.130134+00:00"
     }
   },
   "history": [
@@ -345,6 +360,14 @@
       "topic": "Motherhood and Love",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-04T19:00:03.902512+00:00"
+    },
+    {
+      "drive_id": "1RF_50T86B7Z1MVDXBT-p7m9Smj2Cpi7Y",
+      "yt_id": "C9g6NhSiOu8",
+      "title": "The most comforting bedtime routine... #Shorts",
+      "topic": "Bedtime Story",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T13:15:49.130134+00:00"
     }
   ]
 }
