@@ -239,6 +239,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-05T13:15:49.130134+00:00"
+    },
+    "1Bg22ikNmRuhoFI-79gPvj8_YiEXiKYoQ": {
+      "name": "Reel 13 - Praise the Effort, Not the Result.mp4",
+      "yt_id": "CQ5k8UU9Tj8",
+      "yt_url": "https://youtu.be/CQ5k8UU9Tj8",
+      "title": "This drawing will make you cry... #Shorts",
+      "topic": "Emotional animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#emotional"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T22:42:03.791315+00:00"
     }
   },
   "history": [
@@ -368,6 +383,14 @@
       "topic": "Bedtime Story",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-05T13:15:49.130134+00:00"
+    },
+    {
+      "drive_id": "1Bg22ikNmRuhoFI-79gPvj8_YiEXiKYoQ",
+      "yt_id": "CQ5k8UU9Tj8",
+      "title": "This drawing will make you cry... #Shorts",
+      "topic": "Emotional animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T22:42:03.791315+00:00"
     }
   ]
 }
