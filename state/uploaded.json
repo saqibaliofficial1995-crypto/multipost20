@@ -254,6 +254,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-05T22:42:03.791315+00:00"
+    },
+    "1z5NLEQwQrUMCCY-PefoH98PySUXKlWRr": {
+      "name": "Reel 14 - When He Says I Can't, He Means Stay With Me.mp4",
+      "yt_id": "WjXn7hcXZx0",
+      "yt_url": "https://youtu.be/WjXn7hcXZx0",
+      "title": "The secret meaning behind 'I can't' #Shorts",
+      "topic": "Emotional Support",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#emotional",
+        "#parenting"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-06T13:19:48.644770+00:00"
     }
   },
   "history": [
@@ -391,6 +406,14 @@
       "topic": "Emotional animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-05T22:42:03.791315+00:00"
+    },
+    {
+      "drive_id": "1z5NLEQwQrUMCCY-PefoH98PySUXKlWRr",
+      "yt_id": "WjXn7hcXZx0",
+      "title": "The secret meaning behind 'I can't' #Shorts",
+      "topic": "Emotional Support",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-06T13:19:48.644770+00:00"
     }
   ]
 }
