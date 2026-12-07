@@ -284,6 +284,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-06T22:46:26.742310+00:00"
+    },
+    "1Hsa35f7yxGKlgkP287ZfYC3SkUJdZNnP": {
+      "name": "Reel 16 - Apologise to Your Child.mp4",
+      "yt_id": "F3bDAAUTVvU",
+      "yt_url": "https://youtu.be/F3bDAAUTVvU",
+      "title": "She fixed his broken heart in seconds... #Shorts",
+      "topic": "Emotional healing animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#emotional",
+        "#animation"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-07T15:06:17.057555+00:00"
     }
   },
   "history": [
@@ -437,6 +452,14 @@
       "topic": "Creative Parenting",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-06T22:46:26.742310+00:00"
+    },
+    {
+      "drive_id": "1Hsa35f7yxGKlgkP287ZfYC3SkUJdZNnP",
+      "yt_id": "F3bDAAUTVvU",
+      "title": "She fixed his broken heart in seconds... #Shorts",
+      "topic": "Emotional healing animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-07T15:06:17.057555+00:00"
     }
   ]
 }
