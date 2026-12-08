@@ -299,6 +299,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-07T15:06:17.057555+00:00"
+    },
+    "1tpUGkl_m7zox1uHJb2JOnsQWTRL2c9u1": {
+      "name": "Reel 17 - Home Is Where He Can Finally Fall Apart.mp4",
+      "yt_id": "BkiNMHeRNaw",
+      "yt_url": "https://youtu.be/BkiNMHeRNaw",
+      "title": "The moment that changes everything... #Shorts",
+      "topic": "emotional animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#kindness",
+        "#animation"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-08T04:59:48.362913+00:00"
     }
   },
   "history": [
@@ -460,6 +475,14 @@
       "topic": "Emotional healing animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-07T15:06:17.057555+00:00"
+    },
+    {
+      "drive_id": "1tpUGkl_m7zox1uHJb2JOnsQWTRL2c9u1",
+      "yt_id": "BkiNMHeRNaw",
+      "title": "The moment that changes everything... #Shorts",
+      "topic": "emotional animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-08T04:59:48.362913+00:00"
     }
   ]
 }
