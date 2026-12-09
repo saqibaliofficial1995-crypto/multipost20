@@ -14,5 +14,30 @@
   "watermark": "@littleminds",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a kind, empathetic, clear woman's voice with engaging modern parenting-coach warmth and crisp rhythm:"
+  "style": "Read aloud in a kind, empathetic, clear woman's voice with engaging modern parenting-coach warmth and crisp rhythm:",
+  "visual": {
+    "style_label": "Gentle Parenting Phrase \u2022 Liberation Sans Mint",
+    "caption_mode": "cinematic_phrase",
+    "font_name": "Liberation Sans",
+    "font_size": 48,
+    "primary_color": "&H00E8FFE8&",
+    "highlight_color": "&H00B0FFB0&",
+    "outline_color": "&H000A1A0A&",
+    "bold": true,
+    "italic": false,
+    "border_style": 1,
+    "outline": 4,
+    "shadow": 3,
+    "alignment": 2,
+    "margin_v": 420,
+    "margin_lr": 95,
+    "text_case": "sentence",
+    "words_per_chunk": 5,
+    "max_chars": 32,
+    "watermark": "Little Minds",
+    "wm_align": 8,
+    "wm_margin_v": 135,
+    "wm_margin_lr": 50,
+    "wm_size": 28
+  }
 }
