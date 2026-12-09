@@ -329,6 +329,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-08T21:56:25.668509+00:00"
+    },
+    "1KaEypIRk8Ba9tuQzSQ7rh6sQLSbCezog": {
+      "name": "Reel 19 - When He Lies, He's Afraid, Not Bad.mp4",
+      "yt_id": "IwppGoVZCBg",
+      "yt_url": "https://youtu.be/IwppGoVZCBg",
+      "title": "The secret behind the broken vase... #Shorts",
+      "topic": "Emotional Animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#storytime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-09T17:53:02.616662+00:00"
     }
   },
   "history": [
@@ -506,6 +521,14 @@
       "topic": "Family Reconciliation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-08T21:56:25.668509+00:00"
+    },
+    {
+      "drive_id": "1KaEypIRk8Ba9tuQzSQ7rh6sQLSbCezog",
+      "yt_id": "IwppGoVZCBg",
+      "title": "The secret behind the broken vase... #Shorts",
+      "topic": "Emotional Animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-09T17:53:02.616662+00:00"
     }
   ]
 }
