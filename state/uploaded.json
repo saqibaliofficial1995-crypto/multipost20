@@ -344,6 +344,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-09T17:53:02.616662+00:00"
+    },
+    "1pt6M8Emiyq0AxDiSnfKRSUnWBF7sczLr": {
+      "name": "Reel 20 - His Fear Is Real, Even If the Monster Isn't.mp4",
+      "yt_id": "NB3Qx0gyJco",
+      "yt_url": "https://youtu.be/NB3Qx0gyJco",
+      "title": "The secret to beating the dark... #Shorts",
+      "topic": "animated storytime",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#storytime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-10T19:34:20.391513+00:00"
     }
   },
   "history": [
@@ -529,6 +544,14 @@
       "topic": "Emotional Animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-09T17:53:02.616662+00:00"
+    },
+    {
+      "drive_id": "1pt6M8Emiyq0AxDiSnfKRSUnWBF7sczLr",
+      "yt_id": "NB3Qx0gyJco",
+      "title": "The secret to beating the dark... #Shorts",
+      "topic": "animated storytime",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-10T19:34:20.391513+00:00"
     }
   ]
 }
