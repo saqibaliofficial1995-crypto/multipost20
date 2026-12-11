@@ -359,6 +359,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-10T19:34:20.391513+00:00"
+    },
+    "1NUyVbDxflKyiy8A_FGCYQphtfkeJ6Xdh": {
+      "name": "Reel 21 - New Food Feels Scary, Not Yucky.mp4",
+      "yt_id": "G6tSbS0YKNA",
+      "yt_url": "https://youtu.be/G6tSbS0YKNA",
+      "title": "The magical path to happiness... #Shorts",
+      "topic": "Animated storytime",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#storytime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-11T20:46:44.083339+00:00"
     }
   },
   "history": [
@@ -552,6 +567,14 @@
       "topic": "animated storytime",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-10T19:34:20.391513+00:00"
+    },
+    {
+      "drive_id": "1NUyVbDxflKyiy8A_FGCYQphtfkeJ6Xdh",
+      "yt_id": "G6tSbS0YKNA",
+      "title": "The magical path to happiness... #Shorts",
+      "topic": "Animated storytime",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-11T20:46:44.083339+00:00"
     }
   ]
 }
