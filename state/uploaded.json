@@ -374,6 +374,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-11T20:46:44.083339+00:00"
+    },
+    "1-b-7SAykq6NYKcfaV0ZgYbADRzRxOYgP": {
+      "name": "Reel 22 - Goodbye to Play Is Still a Goodbye.mp4",
+      "yt_id": "bm2LCCotySY",
+      "yt_url": "https://youtu.be/bm2LCCotySY",
+      "title": "The most heartwarming goodbye you will ever see #Shorts",
+      "topic": "Animated Story",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#wholesome"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-12T19:32:38.605447+00:00"
     }
   },
   "history": [
@@ -575,6 +590,14 @@
       "topic": "Animated storytime",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-11T20:46:44.083339+00:00"
+    },
+    {
+      "drive_id": "1-b-7SAykq6NYKcfaV0ZgYbADRzRxOYgP",
+      "yt_id": "bm2LCCotySY",
+      "title": "The most heartwarming goodbye you will ever see #Shorts",
+      "topic": "Animated Story",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-12T19:32:38.605447+00:00"
     }
   ]
 }
