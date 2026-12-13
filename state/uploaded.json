@@ -389,6 +389,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-12T19:32:38.605447+00:00"
+    },
+    "15oLxF11rkZ3gaFCW4IVXErW71nQravBU": {
+      "name": "Reel 23 - Comparison Steals His Confidence.mp4",
+      "yt_id": "zp9Y3gRI8wI",
+      "yt_url": "https://youtu.be/zp9Y3gRI8wI",
+      "title": "The moment everything changes... #Shorts",
+      "topic": "Emotional Animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#storytime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-13T19:02:07.784219+00:00"
     }
   },
   "history": [
@@ -598,6 +613,14 @@
       "topic": "Animated Story",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-12T19:32:38.605447+00:00"
+    },
+    {
+      "drive_id": "15oLxF11rkZ3gaFCW4IVXErW71nQravBU",
+      "yt_id": "zp9Y3gRI8wI",
+      "title": "The moment everything changes... #Shorts",
+      "topic": "Emotional Animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-13T19:02:07.784219+00:00"
     }
   ]
 }
