@@ -404,6 +404,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-13T19:02:07.784219+00:00"
+    },
+    "1Ug8jiHiH3hdb7bIdEqr3uMDGOA7kA43B": {
+      "name": "Reel 25 - A Rushed Morning Follows Him All Day.mp4",
+      "yt_id": "iZhCuodz3CI",
+      "yt_url": "https://youtu.be/iZhCuodz3CI",
+      "title": "The moment every parent feels... #Shorts",
+      "topic": "Parenting animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#parenting",
+        "#emotional"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-14T20:45:24.022499+00:00"
     }
   },
   "history": [
@@ -621,6 +636,14 @@
       "topic": "Emotional Animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-13T19:02:07.784219+00:00"
+    },
+    {
+      "drive_id": "1Ug8jiHiH3hdb7bIdEqr3uMDGOA7kA43B",
+      "yt_id": "iZhCuodz3CI",
+      "title": "The moment every parent feels... #Shorts",
+      "topic": "Parenting animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-14T20:45:24.022499+00:00"
     }
   ]
 }
