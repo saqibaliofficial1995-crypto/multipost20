@@ -419,6 +419,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-14T20:45:24.022499+00:00"
+    },
+    "1yJzNyHNLhKatz5fb8r28sy-qy3ijFASx": {
+      "name": "Reel 26 - Every 'Why' Is a Door to His World.mp4",
+      "yt_id": "RVa3Oyxa0V4",
+      "yt_url": "https://youtu.be/RVa3Oyxa0V4",
+      "title": "The moment everything changes... #Shorts",
+      "topic": "Emotional Animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#emotional"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-16T00:16:19.984205+00:00"
     }
   },
   "history": [
@@ -644,6 +659,14 @@
       "topic": "Parenting animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-14T20:45:24.022499+00:00"
+    },
+    {
+      "drive_id": "1yJzNyHNLhKatz5fb8r28sy-qy3ijFASx",
+      "yt_id": "RVa3Oyxa0V4",
+      "title": "The moment everything changes... #Shorts",
+      "topic": "Emotional Animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-16T00:16:19.984205+00:00"
     }
   ]
 }
