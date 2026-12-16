@@ -434,6 +434,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-16T00:16:19.984205+00:00"
+    },
+    "1-KfupB5ikha_k6m4ZlE7ks2DNaGR397k": {
+      "name": "Reel 27 - When He Says 'Watch Me', He Means 'See Me'.mp4",
+      "yt_id": "FUxagerMzrI",
+      "yt_url": "https://youtu.be/FUxagerMzrI",
+      "title": "The magical moment you won't believe! #Shorts",
+      "topic": "Magical family animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#magic"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-16T15:19:51.859088+00:00"
     }
   },
   "history": [
@@ -667,6 +682,14 @@
       "topic": "Emotional Animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-16T00:16:19.984205+00:00"
+    },
+    {
+      "drive_id": "1-KfupB5ikha_k6m4ZlE7ks2DNaGR397k",
+      "yt_id": "FUxagerMzrI",
+      "title": "The magical moment you won't believe! #Shorts",
+      "topic": "Magical family animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-16T15:19:51.859088+00:00"
     }
   ]
 }
