@@ -509,6 +509,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-18T10:30:59.534820+00:00"
+    },
+    "1BRgzh2LzzUNxub4j0XPwbttRB5gAHOQZ": {
+      "name": "Reel 32 - When He Won't Share, He's Still Learning Boundaries.mp4",
+      "yt_id": "WiNu8RE8E7s",
+      "yt_url": "https://youtu.be/WiNu8RE8E7s",
+      "title": "The parenting hack that actually works #Shorts",
+      "topic": "Parenting Tips",
+      "tags_count": 12,
+      "hashtags": [
+        "#parenting",
+        "#shorts",
+        "#kids"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-18T20:30:45.280571+00:00"
     }
   },
   "history": [
@@ -782,6 +797,14 @@
       "topic": "Parenting and emotional support",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-18T10:30:59.534820+00:00"
+    },
+    {
+      "drive_id": "1BRgzh2LzzUNxub4j0XPwbttRB5gAHOQZ",
+      "yt_id": "WiNu8RE8E7s",
+      "title": "The parenting hack that actually works #Shorts",
+      "topic": "Parenting Tips",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-18T20:30:45.280571+00:00"
     }
   ]
 }
