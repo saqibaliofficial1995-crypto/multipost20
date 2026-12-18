@@ -494,6 +494,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-17T20:33:19.475502+00:00"
+    },
+    "1HUyjvQj96JBrI-68TPEmtGPwi5xHvdiH": {
+      "name": "Reel 31 - A Hug Before the Lesson.mp4",
+      "yt_id": "MUfRfUw4HtU",
+      "yt_url": "https://youtu.be/MUfRfUw4HtU",
+      "title": "The secret to fixing a broken heart #Shorts",
+      "topic": "Parenting and emotional support",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#parenting",
+        "#emotional"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-18T10:30:59.534820+00:00"
     }
   },
   "history": [
@@ -759,6 +774,14 @@
       "topic": "Parenting psychology",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-17T20:33:19.475502+00:00"
+    },
+    {
+      "drive_id": "1HUyjvQj96JBrI-68TPEmtGPwi5xHvdiH",
+      "yt_id": "MUfRfUw4HtU",
+      "title": "The secret to fixing a broken heart #Shorts",
+      "topic": "Parenting and emotional support",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-18T10:30:59.534820+00:00"
     }
   ]
 }
