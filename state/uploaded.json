@@ -599,6 +599,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-20T15:41:40.710945+00:00"
+    },
+    "12ePhIoX_iecF6xQutN24H6AUbRD_MZuu": {
+      "name": "Reel 42 - The Car Ride Is Where He Opens Up.mp4",
+      "yt_id": "1UNG0kRAj_c",
+      "yt_url": "https://youtu.be/1UNG0kRAj_c",
+      "title": "The moment this baby stops crying is priceless #Shorts",
+      "topic": "Animated family story",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#family"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-20T19:59:53.399407+00:00"
     }
   },
   "history": [
@@ -920,6 +935,14 @@
       "topic": "emotional support",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-20T15:41:40.710945+00:00"
+    },
+    {
+      "drive_id": "12ePhIoX_iecF6xQutN24H6AUbRD_MZuu",
+      "yt_id": "1UNG0kRAj_c",
+      "title": "The moment this baby stops crying is priceless #Shorts",
+      "topic": "Animated family story",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-20T19:59:53.399407+00:00"
     }
   ]
 }
