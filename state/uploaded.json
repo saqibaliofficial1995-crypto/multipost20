@@ -584,6 +584,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-20T10:04:37.866517+00:00"
+    },
+    "122HPBtuLSYQOVw6qjbcnje__Rq4Jn5er": {
+      "name": "Reel 38 - Tantrums Are Not Manipulation.mp4",
+      "yt_id": "Go5MaJBd-mw",
+      "yt_url": "https://youtu.be/Go5MaJBd-mw",
+      "title": "The gentlest way to comfort a crying friend #Shorts",
+      "topic": "emotional support",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#kindness",
+        "#emotional"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-20T15:41:40.710945+00:00"
     }
   },
   "history": [
@@ -897,6 +912,14 @@
       "topic": "Parenting and Kindness",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-20T10:04:37.866517+00:00"
+    },
+    {
+      "drive_id": "122HPBtuLSYQOVw6qjbcnje__Rq4Jn5er",
+      "yt_id": "Go5MaJBd-mw",
+      "title": "The gentlest way to comfort a crying friend #Shorts",
+      "topic": "emotional support",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-20T15:41:40.710945+00:00"
     }
   ]
 }
