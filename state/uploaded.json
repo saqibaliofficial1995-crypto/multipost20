@@ -569,6 +569,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-19T19:48:52.349000+00:00"
+    },
+    "1OJWOT3raErKPaWFZ1v54qONPqlotfR96": {
+      "name": "Reel 36 - He Learns Kindness by Being Treated Kindly.mp4",
+      "yt_id": "_Td5iBM2zoE",
+      "yt_url": "https://youtu.be/_Td5iBM2zoE",
+      "title": "The secret to raising a kind child #Shorts",
+      "topic": "Parenting and Kindness",
+      "tags_count": 12,
+      "hashtags": [
+        "#parenting",
+        "#kindness",
+        "#shorts"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-20T10:04:37.866517+00:00"
     }
   },
   "history": [
@@ -874,6 +889,14 @@
       "topic": "Parenting animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-19T19:48:52.349000+00:00"
+    },
+    {
+      "drive_id": "1OJWOT3raErKPaWFZ1v54qONPqlotfR96",
+      "yt_id": "_Td5iBM2zoE",
+      "title": "The secret to raising a kind child #Shorts",
+      "topic": "Parenting and Kindness",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-20T10:04:37.866517+00:00"
     }
   ]
 }
