@@ -659,6 +659,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-22T11:27:59.073682+00:00"
+    },
+    "1lBhyJgFeBFe43ZJGFYUqVkmwJU1W2Gnq": {
+      "name": "Reel 39 - Let Her Choose \u2014 Small Choices Build Big Confidence.mp4",
+      "yt_id": "YXsk7MTvt3k",
+      "yt_url": "https://youtu.be/YXsk7MTvt3k",
+      "title": "The magical choice that changes everything... #Shorts",
+      "topic": "Animated parenting story",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#parenting"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-22T21:27:02.263641+00:00"
     }
   },
   "history": [
@@ -1012,6 +1027,14 @@
       "topic": "parenting comfort",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-22T11:27:59.073682+00:00"
+    },
+    {
+      "drive_id": "1lBhyJgFeBFe43ZJGFYUqVkmwJU1W2Gnq",
+      "yt_id": "YXsk7MTvt3k",
+      "title": "The magical choice that changes everything... #Shorts",
+      "topic": "Animated parenting story",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-22T21:27:02.263641+00:00"
     }
   ]
 }
