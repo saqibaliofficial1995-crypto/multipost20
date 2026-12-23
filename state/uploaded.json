@@ -674,6 +674,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-22T21:27:02.263641+00:00"
+    },
+    "1kItmC5erHpIIZOdbz4G3BgvSyRZTspy2": {
+      "name": "Reel 44 - Let Him Help, Even If It's Slower.mp4",
+      "yt_id": "orETZAjeTOQ",
+      "yt_url": "https://youtu.be/orETZAjeTOQ",
+      "title": "This baby's journey is pure magic... #Shorts",
+      "topic": "animated storytime",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#cutebaby"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-23T11:25:17.740437+00:00"
     }
   },
   "history": [
@@ -1035,6 +1050,14 @@
       "topic": "Animated parenting story",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-22T21:27:02.263641+00:00"
+    },
+    {
+      "drive_id": "1kItmC5erHpIIZOdbz4G3BgvSyRZTspy2",
+      "yt_id": "orETZAjeTOQ",
+      "title": "This baby's journey is pure magic... #Shorts",
+      "topic": "animated storytime",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-23T11:25:17.740437+00:00"
     }
   ]
 }
