@@ -719,6 +719,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-24T11:25:03.182825+00:00"
+    },
+    "1GoqktJLXYMPJK-LL78xruS2nhRcKG58_": {
+      "name": "Reel 24 - Losing Is Practice, Not Failure.mp4",
+      "yt_id": "ftxo1XdJIV0",
+      "yt_url": "https://youtu.be/ftxo1XdJIV0",
+      "title": "The secret to winning every game #Shorts",
+      "topic": "Motivational Animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#motivation",
+        "#cute"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-24T21:17:30.070342+00:00"
     }
   },
   "history": [
@@ -1104,6 +1119,14 @@
       "topic": "animated story",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-24T11:25:03.182825+00:00"
+    },
+    {
+      "drive_id": "1GoqktJLXYMPJK-LL78xruS2nhRcKG58_",
+      "yt_id": "ftxo1XdJIV0",
+      "title": "The secret to winning every game #Shorts",
+      "topic": "Motivational Animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-24T21:17:30.070342+00:00"
     }
   ]
 }
