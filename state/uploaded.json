@@ -749,6 +749,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-25T11:29:38.113661+00:00"
+    },
+    "1mzXPXViMzT311WBaTISj-IcgtJw7LOyW": {
+      "name": "Reel 54 - His First Day Feels Bigger Than It Looks.mp4",
+      "yt_id": "98i8ZWM40OU",
+      "yt_url": "https://youtu.be/98i8ZWM40OU",
+      "title": "The moment he finally finds the courage... #Shorts",
+      "topic": "emotional animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#storytime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-25T21:19:26.139474+00:00"
     }
   },
   "history": [
@@ -1150,6 +1165,14 @@
       "topic": "parenting animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-25T11:29:38.113661+00:00"
+    },
+    {
+      "drive_id": "1mzXPXViMzT311WBaTISj-IcgtJw7LOyW",
+      "yt_id": "98i8ZWM40OU",
+      "title": "The moment he finally finds the courage... #Shorts",
+      "topic": "emotional animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-25T21:19:26.139474+00:00"
     }
   ]
 }
