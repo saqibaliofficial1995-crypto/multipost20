@@ -734,6 +734,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-24T21:17:30.070342+00:00"
+    },
+    "1E7EBQv2lV0Sw2TRJewBrvRuFEIW76Nfc": {
+      "name": "Reel 52 - He Remembers How You Made Him Feel, Not What You Said.mp4",
+      "yt_id": "8wcglinbREo",
+      "yt_url": "https://youtu.be/8wcglinbREo",
+      "title": "Why kids forget what you say... #Shorts",
+      "topic": "parenting animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#parenting",
+        "#familylove"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-25T11:29:38.113661+00:00"
     }
   },
   "history": [
@@ -1127,6 +1142,14 @@
       "topic": "Motivational Animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-24T21:17:30.070342+00:00"
+    },
+    {
+      "drive_id": "1E7EBQv2lV0Sw2TRJewBrvRuFEIW76Nfc",
+      "yt_id": "8wcglinbREo",
+      "title": "Why kids forget what you say... #Shorts",
+      "topic": "parenting animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-25T11:29:38.113661+00:00"
     }
   ]
 }
