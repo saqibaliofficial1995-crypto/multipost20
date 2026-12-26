@@ -764,6 +764,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-25T21:19:26.139474+00:00"
+    },
+    "17KMOHc23WGxVF_gZ-z0ElZh1LoThXx3q": {
+      "name": "Reel 55 - The Quiet After a Meltdown Is When He Needs You Most.mp4",
+      "yt_id": "fH4s-Iy9D8I",
+      "yt_url": "https://youtu.be/fH4s-Iy9D8I",
+      "title": "The lesson that changed everything... #Shorts",
+      "topic": "Animated Storytime",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#storytime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-26T10:57:11.294940+00:00"
     }
   },
   "history": [
@@ -1173,6 +1188,14 @@
       "topic": "emotional animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-25T21:19:26.139474+00:00"
+    },
+    {
+      "drive_id": "17KMOHc23WGxVF_gZ-z0ElZh1LoThXx3q",
+      "yt_id": "fH4s-Iy9D8I",
+      "title": "The lesson that changed everything... #Shorts",
+      "topic": "Animated Storytime",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-26T10:57:11.294940+00:00"
     }
   ]
 }
