@@ -794,6 +794,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-26T20:07:12.759791+00:00"
+    },
+    "1VcTM2e92TXI1AuGrfHzsIGnlJ_nCDkDx": {
+      "name": "Reel 41 - Say What You See, Not What You Judge.mp4",
+      "yt_id": "EReP3Kg95yY",
+      "yt_url": "https://youtu.be/EReP3Kg95yY",
+      "title": "He didn't just clean it up... #Shorts",
+      "topic": "Family animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#storytime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-27T11:07:46.030745+00:00"
     }
   },
   "history": [
@@ -1219,6 +1234,14 @@
       "topic": "Parenting and emotional support",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-26T20:07:12.759791+00:00"
+    },
+    {
+      "drive_id": "1VcTM2e92TXI1AuGrfHzsIGnlJ_nCDkDx",
+      "yt_id": "EReP3Kg95yY",
+      "title": "He didn't just clean it up... #Shorts",
+      "topic": "Family animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-27T11:07:46.030745+00:00"
     }
   ]
 }
