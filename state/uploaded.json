@@ -809,6 +809,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-27T11:07:46.030745+00:00"
+    },
+    "1AEIkRyjy4f0cNAzIIn7O75zubbxqIAsq": {
+      "name": "Reel 45 - A Tired Parent Is Not a Bad Parent.mp4",
+      "yt_id": "H0qAzJXwZZg",
+      "yt_url": "https://youtu.be/H0qAzJXwZZg",
+      "title": "The tiny moment that changes everything... #Shorts",
+      "topic": "Family bonding",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#parenting",
+        "#cozyvibes"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-27T20:38:22.268196+00:00"
     }
   },
   "history": [
@@ -1242,6 +1257,14 @@
       "topic": "Family animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-27T11:07:46.030745+00:00"
+    },
+    {
+      "drive_id": "1AEIkRyjy4f0cNAzIIn7O75zubbxqIAsq",
+      "yt_id": "H0qAzJXwZZg",
+      "title": "The tiny moment that changes everything... #Shorts",
+      "topic": "Family bonding",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-27T20:38:22.268196+00:00"
     }
   ]
 }
