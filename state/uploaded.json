@@ -824,6 +824,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-27T20:38:22.268196+00:00"
+    },
+    "1UxIlvpRigeCP_ruZYI5py4nyQT_Lpv69": {
+      "name": "Reel 59 - When He Says 'I Did It Myself', Believe Him.mp4",
+      "yt_id": "uFlPy6xjgak",
+      "yt_url": "https://youtu.be/uFlPy6xjgak",
+      "title": "Watch the tower fall in slow motion... #Shorts",
+      "topic": "block stacking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#satisfying",
+        "#animation"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-28T12:59:53.141224+00:00"
     }
   },
   "history": [
@@ -1265,6 +1280,14 @@
       "topic": "Family bonding",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-27T20:38:22.268196+00:00"
+    },
+    {
+      "drive_id": "1UxIlvpRigeCP_ruZYI5py4nyQT_Lpv69",
+      "yt_id": "uFlPy6xjgak",
+      "title": "Watch the tower fall in slow motion... #Shorts",
+      "topic": "block stacking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-28T12:59:53.141224+00:00"
     }
   ]
 }
