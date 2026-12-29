@@ -854,6 +854,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-29T00:39:16.731052+00:00"
+    },
+    "1Nn7FBs09YzKHnPluUTzEvLhg9xHJK7ri": {
+      "name": "Reel 65 - Let the Tears Come.mp4",
+      "yt_id": "TZD_KAk-wtY",
+      "yt_url": "https://youtu.be/TZD_KAk-wtY",
+      "title": "The secret to healing a broken heart #Shorts",
+      "topic": "Emotional healing",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#healing",
+        "#comfort"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-29T12:24:44.161753+00:00"
     }
   },
   "history": [
@@ -1311,6 +1326,14 @@
       "topic": "wholesome animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-29T00:39:16.731052+00:00"
+    },
+    {
+      "drive_id": "1Nn7FBs09YzKHnPluUTzEvLhg9xHJK7ri",
+      "yt_id": "TZD_KAk-wtY",
+      "title": "The secret to healing a broken heart #Shorts",
+      "topic": "Emotional healing",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-29T12:24:44.161753+00:00"
     }
   ]
 }
