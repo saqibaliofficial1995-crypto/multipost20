@@ -869,6 +869,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-29T12:24:44.161753+00:00"
+    },
+    "1c71_pEaJGG0fUTHGNTlOJ2SSLpgeTloa": {
+      "name": "Reel 60 - The Smallest Thank You.mp4",
+      "yt_id": "pB8vv0Z47yA",
+      "yt_url": "https://youtu.be/pB8vv0Z47yA",
+      "title": "The sweetest gesture you'll see today #Shorts",
+      "topic": "wholesome animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cute",
+        "#wholesome"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-29T22:14:28.808789+00:00"
     }
   },
   "history": [
@@ -1334,6 +1349,14 @@
       "topic": "Emotional healing",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-29T12:24:44.161753+00:00"
+    },
+    {
+      "drive_id": "1c71_pEaJGG0fUTHGNTlOJ2SSLpgeTloa",
+      "yt_id": "pB8vv0Z47yA",
+      "title": "The sweetest gesture you'll see today #Shorts",
+      "topic": "wholesome animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-29T22:14:28.808789+00:00"
     }
   ]
 }
