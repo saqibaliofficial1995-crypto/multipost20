@@ -884,6 +884,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-29T22:14:28.808789+00:00"
+    },
+    "10e7nj-BDbaKn6io6HUk_vbElFF29__QO": {
+      "name": "Reel 66 - I Love You, Even on Hard Days.mp4",
+      "yt_id": "yONekKJv1G8",
+      "yt_url": "https://youtu.be/yONekKJv1G8",
+      "title": "The moment that changes everything... #Shorts",
+      "topic": "Emotional animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#emotional"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-30T11:49:04.824627+00:00"
     }
   },
   "history": [
@@ -1357,6 +1372,14 @@
       "topic": "wholesome animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-29T22:14:28.808789+00:00"
+    },
+    {
+      "drive_id": "10e7nj-BDbaKn6io6HUk_vbElFF29__QO",
+      "yt_id": "yONekKJv1G8",
+      "title": "The moment that changes everything... #Shorts",
+      "topic": "Emotional animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-30T11:49:04.824627+00:00"
     }
   ]
 }
