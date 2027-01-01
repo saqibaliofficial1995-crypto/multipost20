@@ -944,6 +944,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-31T21:52:27.233034+00:00"
+    },
+    "1ZttyUexmJ57WicnL-li_xlbqp71e-0yd": {
+      "name": "Reel 80 - When He Erases Again and Again, He's Afraid of Getting It Wrong.mp4",
+      "yt_id": "4SV3hNNDAsU",
+      "yt_url": "https://youtu.be/4SV3hNNDAsU",
+      "title": "The drawing that changed everything... #Shorts",
+      "topic": "Cute animation story",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#art"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2027-01-01T12:42:22.650080+00:00"
     }
   },
   "history": [
@@ -1449,6 +1464,14 @@
       "topic": "Plant Growth",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-31T21:52:27.233034+00:00"
+    },
+    {
+      "drive_id": "1ZttyUexmJ57WicnL-li_xlbqp71e-0yd",
+      "yt_id": "4SV3hNNDAsU",
+      "title": "The drawing that changed everything... #Shorts",
+      "topic": "Cute animation story",
+      "drive_removal": "unlinked",
+      "timestamp": "2027-01-01T12:42:22.650080+00:00"
     }
   ]
 }
